@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>campus-ai</title>
+  <link rel="stylesheet" href="chat.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="logo">campus<span class="accent">ai</span></div>
+      <button class="reset-btn" id="resetBtn">new chat</button>
+    </header>
+    <main class="messages" id="messages">
+      <div class="message assistant">
+        <div class="bubble">
+          Hey, I'm your campus assistant. Ask me anything about student life, marketplace tips, housing, or anything else. 👋
+        </div>
+      </div>
+    </main>
+    <footer class="composer">
+      <div class="composer-inner">
+        <textarea id="input" placeholder="Ask anything about campus life..." rows="1"></textarea>
+        <button id="sendBtn" aria-label="Send">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+        </button>
+      </div>
+    </footer>
+  </div>
+  <script src="chat.js"></script>
+</body>
+</html>
